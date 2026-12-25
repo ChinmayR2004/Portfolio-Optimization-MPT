@@ -115,7 +115,7 @@ Annualized returns use arithmetic annualization (mean daily return × 252), whil
    pip install -r requirements.txt
    ```
 
-3. Open `images_MPT/images/images_MPT/images/Modern_Portfolio_Theory.ipynb` in Jupyter Notebook or Google Colab.
+3. Open `Modern_Portfolio_Theory.ipynb` in Jupyter Notebook or Google Colab.
 4. Execute the notebook cells sequentially.
 
 ## Limitations and Assumptions
@@ -127,24 +127,3 @@ Annualized returns use arithmetic annualization (mean daily return × 252), whil
 - Transaction costs, taxes, slippage, and market impact are excluded.
 - The selected stock universe is not point-in-time, so survivorship and selection bias may exist.
 - Annualized returns use arithmetic annualization rather than CAGR.
-
-## Repository Structure
-
-```text
-Portfolio-Optimization-MPT/
-├── README.md
-├── requirements.txt
-└── images_MPT/
-    └── images/
-        └── images_MPT/
-            └── images/
-                ├── Modern_Portfolio_Theory.ipynb
-                ├── efficient_frontier.png
-                ├── portfolio_allocation.png
-                ├── cumulative_performance.png
-                └── out_of_sample_performance.png
-```
-
----
-
-*For educational and research purposes only. This project does not constitute investment advice.*
